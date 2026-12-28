@@ -6,11 +6,11 @@
 
 ---
 
-* **Языки:** Python (средний уровень), C++ (средний уровень)
-* **SQL:** MySQL — базовые запросы, функции, агрегации, DDL/DML; сейчас в работе `JOIN`, подзапросы, `CTE` и оконные функции
-* **Анализ и визуализация:** `pandas`, `NumPy`, `[оставь нужное: matplotlib / seaborn / Plotly]`
-* **ML:** `[оставь реально использованное: PyTorch / TensorFlow / scikit-learn]`
-* **BI / таблицы:** `[оставь только если реально работал: Excel / Power BI / Tableau — иначе удали строку]`
+* **Языки:** Python, C++
+* **SQL:** MySQL ДОРАБОТАТЬ, DDL/DML; 
+* **Анализ и визуализация:** `pandas`, `NumPy`, `matplotlib / seaborn / Plotly]`РАЗОБРАТЬСЯ ТУТ
+* **ML:** `[PyTorch / TensorFlow / scikit-learn]` И ТУТ 
+* **BI / таблицы:** `[ Excel / Power BI / Tableau ]` РАЗОБРАТЬ  АБ ТЕСТЫ И ДОБАВИТЬ 
 
 #### Закреплённые проекты
 

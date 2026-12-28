@@ -22,12 +22,12 @@
 #### Образование и курсы
 
 * **РУТ (МИИТ)** — Прикладная математика и информатика (бакалавриат, 3 курс)
-* **Stepik** — `[Точное название 1-го курса по Python]` (`[год]`), [сертификат]([ссылка])
+* **Stepik** — `"Поколение Python": курс для начинающих` (`2024`), [сертификат]([[ссылка](https://stepik.org/cert/2541427?lang=en)])
 * **Stepik** — `[Точное название 2-го курса по Python]` (`[год]`), [сертификат]([ссылка])
 * **Stepik** — курс по SQL / MySQL (в процессе)
 
 #### Контакты
 
-* Telegram: [@red5ctor](https://t.me/<tg_handle>)<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1ffbf68c-9817-4a25-96c7-d184fd8a86e7" />
+* Telegram: [@red5ctor](https://github.com/user-attachments/assets/1ffbf68c-9817-4a25-96c7-d184fd8a86e7)
 
 * Email: `red5ctor52@gmail.com`

@@ -28,5 +28,5 @@
 
 #### Контакты
 
-* Telegram: [@<tg_handle>](https://t.me/<tg_handle>)
-* Email: `<email>`
+* Telegram: [@red5ctor](https://t.me/<tg_handle>)
+* Email: `red5ctor52@gmail.com`

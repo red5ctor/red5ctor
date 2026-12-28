@@ -28,6 +28,6 @@
 
 #### Контакты
 
-* Telegram: [@red5ctor](https://t.me/<tg_handle>)<img width="1560" height="1641" alt="image" src="https://github.com/user-attachments/assets/1ffbf68c-9817-4a25-96c7-d184fd8a86e7" />
+* Telegram: [@red5ctor](https://t.me/<tg_handle>)<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/1ffbf68c-9817-4a25-96c7-d184fd8a86e7" />
 
 * Email: `red5ctor52@gmail.com`

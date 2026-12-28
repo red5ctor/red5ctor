@@ -1,16 +1,32 @@
-## Hi there 👋
+### Степанов Александр Евгеньевич
 
-<!--
-**red5ctor/red5ctor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент 3 курса ПМИ, РУТ (МИИТ)
 
-Here are some ideas to get you started:
+Фокус: SQL-аналитика, обработка и визуализация данных, анализ структурных свойств графов и прикладной ML.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+* **Языки:** Python (средний уровень), C++ (средний уровень)
+* **SQL:** MySQL — базовые запросы, функции, агрегации, DDL/DML; сейчас в работе `JOIN`, подзапросы, `CTE` и оконные функции
+* **Анализ и визуализация:** `pandas`, `NumPy`, `[оставь нужное: matplotlib / seaborn / Plotly]`
+* **ML:** `[оставь реально использованное: PyTorch / TensorFlow / scikit-learn]`
+* **BI / таблицы:** `[оставь только если реально работал: Excel / Power BI / Tableau — иначе удали строку]`
+
+#### Закреплённые проекты
+
+| Проект | О чём | Стек |
+| :--- | :--- | :--- |
+| [transaction-graph-analysis](https://github.com/<username>/transaction-graph-analysis) | Анализ графов финансовых транзакций: поиск циклов и расчёт структурных метрик сети | `[Python / C++]` |
+| [pneumonia-mlp-vs-cnn](https://github.com/<username>/pneumonia-mlp-vs-cnn) | Сравнение MLP (baseline) и CNN для классификации пневмонии по рентгеновским снимкам | `Python`, `[PyTorch / TensorFlow]`, `[scikit-learn]` |
+
+#### Образование и курсы
+
+* **РУТ (МИИТ)** — Прикладная математика и информатика (бакалавриат, 3 курс)
+* **Stepik** — `[Точное название 1-го курса по Python]` (`[год]`), [сертификат]([ссылка])
+* **Stepik** — `[Точное название 2-го курса по Python]` (`[год]`), [сертификат]([ссылка])
+* **Stepik** — курс по SQL / MySQL (в процессе)
+
+#### Контакты
+
+* Telegram: [@<tg_handle>](https://t.me/<tg_handle>)
+* Email: `<email>`

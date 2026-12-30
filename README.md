@@ -16,8 +16,8 @@
 
 | Проект | О чём | Стек |
 | :--- | :--- | :--- |
-| [transaction-graph-analysis](https://github.com/<username>/transaction-graph-analysis) | Анализ графов финансовых транзакций: поиск циклов и расчёт структурных метрик сети | `[Python / C++]` |
-| [pneumonia-mlp-vs-cnn](https://github.com/<username>/pneumonia-mlp-vs-cnn) | Сравнение MLP (baseline) и CNN для классификации пневмонии по рентгеновским снимкам | `Python`, `[PyTorch / TensorFlow]`, `[scikit-learn]` |
+| [transaction-graph-analysis](https://github.com/red5ctor/transaction-graph-analysis) | Анализ графов финансовых транзакций: поиск циклов длины 3–4, структурные метрики и критические элементы сети | `Python`, `pandas`, `NumPy`, `NetworkX`, `matplotlib` |
+| [pneumonia-mlp-vs-cnn](https://github.com/red5ctor/pneumonia-mlp-vs-cnn) | Классификация пневмонии по рентгенограммам (PyTorch): селективная классификация («серая зона») с 90.1% покрытия и 96.9% точности | `Python`, `PyTorch`, `scikit-learn`, `pandas` |
 
 #### Образование и курсы
 
